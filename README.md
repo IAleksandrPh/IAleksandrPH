@@ -79,7 +79,7 @@ Understanding, analysing and designing the electronic hardware that embedded sys
 
 ## `03 / FEATURED PROJECTS`
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
 
