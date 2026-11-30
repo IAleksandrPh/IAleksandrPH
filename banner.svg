@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Aleksandr Ivanov — Embedded Systems and Electronic Equipment</title>
+  <desc id="desc">Dark navy engineering banner with circuit-board traces, a microcontroller motif, and two connected engineering disciplines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061426"/>
+      <stop offset="0.55" stop-color="#0A2340"/>
+      <stop offset="1" stop-color="#071A2C"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2B91E8"/>
+      <stop offset="1" stop-color="#35D0C2"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#6AA6D8" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <path d="M0 292H1200" stroke="#2B91E8" stroke-opacity=".28"/>
+  <path d="M0 300H1200" stroke="#35D0C2" stroke-opacity=".16"/>
+
+  <!-- Circuit traces -->
+  <g fill="none" stroke="#2D8CCB" stroke-width="2" opacity=".58">
+    <path d="M0 70H170L205 105H295"/>
+    <path d="M0 96H125L160 131H250"/>
+    <path d="M0 122H95L130 157H220"/>
+    <path d="M1200 55H1080L1045 90H970"/>
+    <path d="M1200 82H1105L1070 117H995"/>
+    <path d="M1200 109H1130L1095 144H1020"/>
+    <path d="M890 0V42L920 72V112"/>
+    <path d="M930 0V27L955 52V91"/>
+    <path d="M1030 360V320L1060 290V250"/>
+    <path d="M1080 360V332L1105 307V270"/>
+  </g>
+  <g fill="#46B8F4" filter="url(#softGlow)">
+    <circle cx="170" cy="70" r="4"/><circle cx="295" cy="105" r="4"/>
+    <circle cx="125" cy="96" r="4"/><circle cx="250" cy="131" r="4"/>
+    <circle cx="1080" cy="55" r="4"/><circle cx="970" cy="90" r="4"/>
+    <circle cx="920" cy="112" r="4"/><circle cx="955" cy="91" r="4"/>
+  </g>
+
+  <!-- Abstract MCU / board motif -->
+  <g transform="translate(935 125)" opacity=".92">
+    <rect x="0" y="0" width="150" height="112" rx="12" fill="#0B2C4A" stroke="url(#glow)" stroke-width="2"/>
+    <rect x="23" y="20" width="104" height="72" rx="6" fill="#07192C" stroke="#3B9DD5" stroke-width="1.5"/>
+    <path d="M43 40H107M43 54H107M43 68H91" stroke="#4FC8D6" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+    <g stroke="#42A9DE" stroke-width="3">
+      <path d="M-12 18H0M-12 38H0M-12 58H0M-12 78H0M-12 98H0"/>
+      <path d="M150 18H162M150 38H162M150 58H162M150 78H162M150 98H162"/>
+      <path d="M25 -12V0M50 -12V0M75 -12V0M100 -12V0M125 -12V0"/>
+      <path d="M25 112V124M50 112V124M75 112V124M100 112V124M125 112V124"/>
+    </g>
+  </g>
+
+  <!-- Header -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="76" y="74" fill="#62C6E9" font-size="15" font-weight="700" letter-spacing="4">ENGINEERING PORTFOLIO / 2026</text>
+    <text x="72" y="151" fill="#F2F7FC" font-size="51" font-weight="700" letter-spacing="1">ALEKSANDR IVANOV</text>
+    <rect x="76" y="174" width="86" height="4" rx="2" fill="url(#glow)"/>
+    <text x="76" y="218" fill="#D6E8F7" font-size="23" font-weight="600" letter-spacing="1.5">EMBEDDED SYSTEMS</text>
+    <text x="76" y="250" fill="#78AFCF" font-size="18" letter-spacing="2">&amp; ELECTRONIC EQUIPMENT DEVELOPMENT</text>
+    <text x="76" y="320" fill="#70A6C8" font-size="13" letter-spacing="2.5">FIRMWARE  •  ELECTRONICS  •  HARDWARE DESIGN</text>
+  </g>
+
+  <!-- Accent connector -->
+  <path d="M76 270H820" stroke="url(#glow)" stroke-width="1.5" opacity=".7"/>
+  <circle cx="820" cy="270" r="4" fill="#35D0C2"/>
+</svg>
