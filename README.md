@@ -30,14 +30,9 @@ I am particularly interested in developing complete devices in which **hardware 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>
-        <img src="https://img.shields.io/badge/01-EMBEDDED-0878C9?style=flat-square" alt="01 Embedded"/>
-      </h3>
-
+      <img src="https://img.shields.io/badge/01-EMBEDDED-0878C9?style=flat-square" alt="01 Embedded"/>
       <h3>STM32 &amp; Firmware Development</h3>
-
       <p>Learning to develop low-level firmware and understand how microcontrollers interact with peripheral hardware.</p>
-
       <ul>
         <li>STM32 / ARM Cortex-M</li>
         <li>Embedded C</li>
@@ -49,16 +44,10 @@ I am particularly interested in developing complete devices in which **hardware 
         <li>I2C / SPI — currently learning</li>
       </ul>
     </td>
-
     <td width="50%" valign="top">
-      <h3>
-        <img src="https://img.shields.io/badge/02-ELECTRONICS-078B83?style=flat-square" alt="02 Electronics"/>
-      </h3>
-
+      <img src="https://img.shields.io/badge/02-ELECTRONICS-078B83?style=flat-square" alt="02 Electronics"/>
       <h3>Electronics &amp; Electrical Engineering</h3>
-
       <p>Studying the electronic principles behind embedded devices and learning to analyse circuits and signals.</p>
-
       <ul>
         <li>Electrical circuit analysis</li>
         <li>Analog and digital electronics</li>
@@ -93,14 +82,9 @@ I am particularly interested in developing complete devices in which **hardware 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>
-        <img src="https://img.shields.io/badge/EMBEDDED-0878C9?style=flat-square" alt="Embedded"/>
-      </h3>
-
+      <img src="https://img.shields.io/badge/EMBEDDED-0878C9?style=flat-square" alt="Embedded"/>
       <h3>STM32F103 Bare-Metal Driver</h3>
-
       <p>A register-level firmware project for the STM32F103RB, developed without HAL or vendor middleware.</p>
-
       <ul>
         <li>System clock configuration: 8 MHz HSE with PLL ×9 to 72 MHz</li>
         <li>GPIO and USART2 drivers</li>
@@ -109,71 +93,46 @@ I am particularly interested in developing complete devices in which **hardware 
         <li>Single-producer/single-consumer ring buffer for ISR-to-main data transfer</li>
         <li>Startup code and linker configuration</li>
       </ul>
-
       <p><strong>Stack:</strong> <code>C</code> <code>STM32</code> <code>CMSIS</code> <code>CMake</code> <code>ARM GNU Toolchain</code> <code>OpenOCD</code></p>
-
       <p><a href="https://github.com/IAleksandrPh/STM32F103-BareMetal-Driver"><strong>→ Open repository</strong></a></p>
     </td>
-
     <td width="50%" valign="top">
-      <h3>
-        <img src="https://img.shields.io/badge/IN%20PROGRESS-BA7A22?style=flat-square" alt="In progress"/>
-      </h3>
-
+      <img src="https://img.shields.io/badge/IN%20PROGRESS-BA7A22?style=flat-square" alt="In progress"/>
       <h3>STM32F103RB Meteostation</h3>
-
       <p>An in-progress personal project to build an environmental monitoring device based on the STM32F103RB.</p>
-
       <p><strong>Planned hardware integration:</strong></p>
-
       <ul>
         <li>BME280 environmental sensor</li>
         <li>OLED display</li>
         <li>I2C communication</li>
         <li>Modular drivers for external devices</li>
       </ul>
-
       <p><strong>Current stage:</strong> initial project structure. Hardware bring-up, sensor communication, and display support are planned.</p>
-
       <p><a href="https://github.com/IAleksandrPh/STM32F103RB-Meteostation"><strong>→ Open repository</strong></a></p>
     </td>
   </tr>
-
   <tr>
     <td width="50%" valign="top">
-      <h3>
-        <img src="https://img.shields.io/badge/EMBEDDED-0878C9?style=flat-square" alt="Embedded"/>
-      </h3>
-
+      <img src="https://img.shields.io/badge/EMBEDDED-0878C9?style=flat-square" alt="Embedded"/>
       <h3>STM32F103RB Template Repository</h3>
-
       <p>A reusable starting point for STM32F103RB firmware projects.</p>
-
       <ul>
         <li>CMake-based project structure</li>
         <li>Startup code and linker configuration</li>
         <li>Separate Application, Core, and Drivers directories</li>
         <li>A dedicated structure for external-device modules</li>
       </ul>
-
       <p><a href="https://github.com/IAleksandrPh/stm32f103rb-TemplateRepository"><strong>→ Open repository</strong></a></p>
     </td>
-
     <td width="50%" valign="top">
-      <h3>
-        <img src="https://img.shields.io/badge/EMBEDDED-0878C9?style=flat-square" alt="Embedded"/>
-      </h3>
-
+      <img src="https://img.shields.io/badge/EMBEDDED-0878C9?style=flat-square" alt="Embedded"/>
       <h3>STM32 Peripheral &amp; Clock Experiments</h3>
-
       <p>A collection of focused exercises exploring STM32 peripherals and low-level configuration.</p>
-
       <ul>
         <li><a href="https://github.com/IAleksandrPh/STM32-UART-Using">STM32 UART Using</a></li>
         <li><a href="https://github.com/IAleksandrPh/STM32-PLL-Registers">STM32 PLL Registers</a></li>
         <li><a href="https://github.com/IAleksandrPh/STM32-Blink-Registers">STM32 Blink Registers</a></li>
       </ul>
-
       <p><strong>Focus:</strong> UART communication, clock configuration, and GPIO register programming.</p>
     </td>
   </tr>
